@@ -16765,3 +16765,5 @@ date,rain_mm,source_group,is_provisional,source,cell_lat,cell_lon
 2026-11-24,18.2000,nasa_power,True,NASA POWER PRECTOTCORR (MERRA-2) - stands in for IMD days not yet published,13.2500,80.2500
 2026-11-25,14.3800,nasa_power,True,NASA POWER PRECTOTCORR (MERRA-2) - stands in for IMD days not yet published,13.2500,80.2500
 2026-11-26,5.9700,nasa_power,True,NASA POWER PRECTOTCORR (MERRA-2) - stands in for IMD days not yet published,13.2500,80.2500
+2026-11-27,7.9000,nasa_power,True,NASA POWER PRECTOTCORR (MERRA-2) - stands in for IMD days not yet published,13.2500,80.2500
+2026-11-28,6.1000,nasa_power,True,NASA POWER PRECTOTCORR (MERRA-2) - stands in for IMD days not yet published,13.2500,80.2500
